@@ -1,121 +1,153 @@
+
 <div align="center">
 
-<img src="./assets/header.svg" alt="Nivedha R" width="100%"/>
+<img src="./hero.svg" width="100%" alt="Nivedha R - Developer"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=500&size=20&duration=3500&pause=1200&color=C0C0C0&background=00000000&center=true&vCenter=true&width=760&height=50&lines=Engineering+ideas+into+meaningful+digital+experiences;1%2C000%2B+programming+problems+solved;Learn.+Build.+Improve.+Repeat." alt="Typing intro"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=C0C0C0&center=true&vCenter=true&width=750&lines=Aspiring+Full-Stack+Developer;Java+%7C+React+%7C+AI-Powered+Applications;1000%2B+Programming+Problems+Solved;Learn.+Build.+Improve.+Repeat." alt="Typing animation"/>
 
 <br/>
 
 <img src="https://komarev.com/ghpvc/?username=Nivedha0621&style=flat-square&color=8B1E2D&label=PROFILE+VIEWS" alt="Profile views"/>
 
-<img src="./assets/divider.svg" width="100%" alt=""/>
-
 </div>
 
-### `01 — THE DEVELOPER`
+---
+
+## 01 / THE DEVELOPER
+
+<div align="center">
+<img src="./about.svg" width="100%" alt="About me"/>
+</div>
 
 ```java
 public class Nivedha {
 
-    String name          = "Nivedha R";
-    String education     = "B.E. Computer Science & Engineering";
-    String institution   = "R.M.D. Engineering College";
-    String primaryLang   = "Java";
-    String role          = "Aspiring Full-Stack Developer";
-    String philosophy    = "Learn. Build. Improve. Repeat.";
+    String name = "Nivedha R";
+    String education = "B.E. Computer Science & Engineering";
+    String college = "R.M.D. Engineering College";
+    String primaryLanguage = "Java";
+    String role = "Aspiring Full-Stack Developer";
+    String philosophy = "Learn. Build. Improve. Repeat.";
 }
 ```
 
-- 🔴 Computer Science & Engineering undergraduate
-- ⚪ 1,000+ programming problems solved, with Java as my primary language
-- ⚫ Gemini Student Ambassador, hackathon participant and student coordinator
-- 🔘 Exploring full-stack engineering and AI-powered applications
+- Computer Science and Engineering undergraduate.
+- Solved 1,000+ programming problems.
+- Gemini Student Ambassador.
+- Interested in full-stack development, AI and building impactful applications.
 
-<div align="center"><img src="./assets/divider.svg" width="100%" alt=""/></div>
+---
 
-### `02 — TECHNICAL ARSENAL`
+## 02 / TECHNICAL ARSENAL
 
 <div align="center">
+<img src="./skills.svg" width="100%" alt="Technical skills"/>
 
-**Languages**<br/>
+**Programming Languages**
+
 <img src="https://skillicons.dev/icons?i=java,python,c,cpp,js&theme=dark"/>
 
-**Frontend**<br/>
+**Frontend**
+
 <img src="https://skillicons.dev/icons?i=html,css,react,tailwind,vite&theme=dark"/>
 
-**Backend & Databases**<br/>
+**Backend & Databases**
+
 <img src="https://skillicons.dev/icons?i=nodejs,supabase,mongodb,mysql&theme=dark"/>
 
-**Tools**<br/>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman&theme=dark"/>
+**Tools**
 
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman&theme=dark"/>
 </div>
 
-<div align="center"><img src="./assets/divider.svg" width="100%" alt=""/></div>
+---
 
-### `03 — SELECTED WORKS`
+## 03 / SELECTED WORKS
 
-| PROJECT | WHAT IT DOES |
-| :-- | :-- |
+<div align="center">
+<img src="./projects.svg" width="100%" alt="Selected projects"/>
+</div>
+
+| Project | Description |
+|---|---|
 | **PARAKH** | Identity screening using OCR and computer vision |
-| **VARNAR 360** | Emergency assistance for travellers |
+| **VARNAR 360** | Emergency assistance application for travellers |
 | **FARM MART** | Digital farmer-to-customer marketplace |
 | **ADAPTO** | Personalised adaptive accessibility hub |
-| **SMART LATE ENTRY** | Smart college late-entry management |
+| **SMART LATE ENTRY** | Smart college late-entry management system |
 | **AI PATIENT MONITORING** | Real-time patient monitoring and risk prediction |
 | **PHISHING URL DETECTOR** | Machine-learning-based suspicious URL classification |
 
-<div align="center"><img src="./assets/divider.svg" width="100%" alt=""/></div>
+---
 
-### `04 — GITHUB STATISTICS`
+## 04 / GITHUB STATISTICS
 
 <div align="center">
 
-<img height="180" alt="Stats" src="https://github-readme-stats.vercel.app/api?username=Nivedha0621&show_icons=true&hide_border=false&bg_color=0a0a0a&title_color=e01b24&text_color=c0c0c0&icon_color=c0c0c0&border_color=3a3a3a&ring_color=e01b24&rank_icon=github"/>
-<img height="180" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nivedha0621&layout=compact&hide_border=false&bg_color=0a0a0a&title_color=e01b24&text_color=c0c0c0&border_color=3a3a3a"/>
+<img src="./stats.svg" width="100%" alt="GitHub statistics design"/>
+
+<a href="https://github.com/Nivedha0621">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Nivedha0621&theme=dark&hide_border=true&background=0A0A0A&ring=E01B24&fire=E01B24&currStreakLabel=C0C0C0" alt="GitHub streak"/>
+</a>
 
 <br/>
 
-<img alt="Streak" src="https://streak-stats.demolab.com?user=Nivedha0621&background=0A0A0A&border=3A3A3A&stroke=3A3A3A&ring=E01B24&fire=E01B24&currStreakNum=C0C0C0&sideNums=C0C0C0&currStreakLabel=E01B24&sideLabels=8C8C8C&dates=8C8C8C"/>
+<a href="https://github.com/Nivedha0621?tab=repositories">
+**EXPLORE MY REPOSITORIES →**
+</a>
 
 </div>
 
-<div align="center"><img src="./assets/divider.svg" width="100%" alt=""/></div>
+---
 
-### `05 — CONTRIBUTION ACTIVITY`
+## 05 / CONTRIBUTION ACTIVITY
 
 <div align="center">
 
-<img alt="Activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=Nivedha0621&bg_color=0A0A0A&color=C0C0C0&line=C1121F&point=FFFFFF&area=true&hide_border=false&area_color=8B0000"/>
-
-<img alt="Contribution snake" src="https://raw.githubusercontent.com/Nivedha0621/Nivedha0621/output/github-contribution-grid-snake-dark.svg"/>
+<img src="https://raw.githubusercontent.com/Nivedha0621/Nivedha0621/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake animation"/>
 
 </div>
 
-<div align="center"><img src="./assets/divider.svg" width="100%" alt=""/></div>
+---
 
-### `06 — BEYOND CODE`
+## 06 / BEYOND CODE
 
-| | |
-| :-- | :-- |
-| **GEMINI STUDENT AMBASSADOR**<br/>Technology community and innovation | **SMART INDIA HACKATHON**<br/>Team House of Codefire · Top 25 at college level |
-| **IIC STARTUP COMPETITION**<br/>Second Prize · Farm Mart | **VEMOTAM'26**<br/>Second Prize · Build in 60 Minutes |
+<div align="center">
+<img src="./achievements.svg" width="100%" alt="Achievements"/>
+</div>
 
-<div align="center"><img src="./assets/divider.svg" width="100%" alt=""/></div>
+| Achievement | Recognition |
+|---|---|
+| **Gemini Student Ambassador** | Technology community and innovation |
+| **Smart India Hackathon** | Team House of Codefire – Top 25 at college level |
+| **IIC Startup Competition** | Second Prize – Farm Mart |
+| **VEMOTAM'26** | Second Prize – Build in 60 Minutes |
+| **Innovex** | Student Coordinator |
 
-### `07 — LET'S CONNECT`
+---
+
+## 07 / LET'S CONNECT
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GITHUB-0A0A0A?style=for-the-badge&logo=github&logoColor=C0C0C0&labelColor=0A0A0A&color=3A3A3A)](https://github.com/Nivedha0621)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A0A0A?style=for-the-badge&logo=linkedin&logoColor=E01B24&labelColor=0A0A0A&color=3A3A3A)](https://www.linkedin.com/in/nivedha-r-b8b894352)
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=E01B24&labelColor=0A0A0A&color=3A3A3A)](https://nivedha0621.github.io/Nivedha-Portfolio/)
+<a href="https://github.com/Nivedha0621">
+<img src="./btn-github.svg" height="42" alt="GitHub"/>
+</a>
 
-<br/>
+<a href="https://www.linkedin.com/in/nivedha-r-b8b894352">
+<img src="./btn-linkedin.svg" height="42" alt="LinkedIn"/>
+</a>
 
-**BUILD WITH PURPOSE.**<br/>
-<sub>Learn continuously. Create fearlessly. Leave an impact.</sub>
+<a href="https://nivedha0621.github.io/Nivedha-Portfolio/">
+<img src="./btn-portfolio.svg" height="42" alt="Portfolio"/>
+</a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:080808,50:780D18,100:080808&section=footer" width="100%" alt=""/>
+<br/><br/>
+
+**BUILD WITH PURPOSE.**
+
+*Learn continuously. Create fearlessly. Leave an impact.*
+
+<img src="./footer.svg" width="100%" alt="Footer"/>
 
 </div>
