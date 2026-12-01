@@ -31,7 +31,7 @@
  <text x="210" y="247" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="80" fill="url(#sv)">N</text>
 </g>
 <!-- text -->
-
+<text x="400" y="150" font-family="Georgia, 'Times New Roman', serif" font-size="14" letter-spacing="9" fill="#e01b24">GitHub</text>
 <text x="400" y="243" font-family="Georgia, 'Times New Roman', serif" font-size="84" letter-spacing="11" fill="url(#sv)">NIVEDHA R</text>
 <rect x="400" y="268" width="0" height="2" fill="url(#rl)"><animate attributeName="width" values="0;520;520;0" keyTimes="0;0.25;0.85;1" dur="9s" repeatCount="indefinite"/></rect>
 <text x="400" y="310" font-family="Georgia, 'Times New Roman', serif" font-size="21" letter-spacing="8" fill="#d6d6d6">ASPIRING FULL-STACK DEVELOPER
