@@ -1,109 +1,62 @@
-
-<!-- =====================================================
-     NIVEDHA R | MINIMAL CRIMSON DEVELOPER PROFILE
-     BLACK • RED • GREY
-====================================================== -->
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:080808,45:242424,80:780D18,100:080808&text=NIVEDHA%20R&fontSize=72&fontColor=EDEDED&fontAlignY=42&desc=SOFTWARE%20DEVELOPER%20%7C%20PROBLEM%20SOLVER&descSize=14&descColor=B0B0B0&descAlignY=62&animation=fadeIn" />
+<img src="./assets/header.svg" alt="Nivedha R" width="100%"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=500&size=20&duration=3500&pause=1200&color=C0C0C0&background=00000000&center=true&vCenter=true&width=760&height=50&lines=Engineering+ideas+into+meaningful+digital+experiences;1%2C000%2B+programming+problems+solved;Learn.+Build.+Improve.+Repeat." alt="Typing intro"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=C83A45&center=true&vCenter=true&width=700&lines=Aspiring+Full-Stack+Developer;Java+%7C+Software+Engineering;Building+Technology+With+Purpose;1000%2B+Programming+Problems+Solved;Always+Learning.+Always+Building." />
+<img src="https://komarev.com/ghpvc/?username=Nivedha0621&style=flat-square&color=8B1E2D&label=PROFILE+VIEWS" alt="Profile views"/>
 
-<br/><br/>
-
-<a href="https://github.com/Nivedha0621">
-<img src="https://komarev.com/ghpvc/?username=Nivedha0621&style=flat-square&color=8B1E2D&label=PROFILE+VIEWS"/>
-</a>
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
 </div>
-
----
-
-<div align="center">
 
 ### `01 — THE DEVELOPER`
-
-*Engineering ideas into meaningful digital experiences.*
-
-</div>
 
 ```java
 public class Nivedha {
 
-    String name = "Nivedha R";
-    String education = "B.E. Computer Science & Engineering";
-    String institution = "R.M.D. Engineering College";
-    String primaryLanguage = "Java";
-    String role = "Aspiring Full-Stack Developer";
-
-    String[] interests = {
-        "Software Development",
-        "Artificial Intelligence",
-        "Problem Solving",
-        "Full-Stack Engineering",
-        "Building Real-World Products"
-    };
-
-    String philosophy = "Learn. Build. Improve. Repeat.";
+    String name          = "Nivedha R";
+    String education     = "B.E. Computer Science & Engineering";
+    String institution   = "R.M.D. Engineering College";
+    String primaryLang   = "Java";
+    String role          = "Aspiring Full-Stack Developer";
+    String philosophy    = "Learn. Build. Improve. Repeat.";
 }
 ```
 
--  Computer Science & Engineering undergraduate.
--  1,000+ programming problems solved.
--  Java as my primary programming language.
--  Gemini Student Ambassador.
--  Hackathon participant, project developer and student coordinator.
--  Exploring full-stack engineering and AI-powered applications.
+- 🔴 Computer Science & Engineering undergraduate
+- ⚪ 1,000+ programming problems solved, with Java as my primary language
+- ⚫ Gemini Student Ambassador, hackathon participant and student coordinator
+- 🔘 Exploring full-stack engineering and AI-powered applications
 
----
-
-<div align="center">
+<div align="center"><img src="./assets/divider.svg" width="100%" alt=""/></div>
 
 ### `02 — TECHNICAL ARSENAL`
 
-*Tools I use to turn ideas into products.*
+<div align="center">
+
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=java,python,c,cpp,js&theme=dark"/>
+
+**Frontend**<br/>
+<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,vite&theme=dark"/>
+
+**Backend & Databases**<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,supabase,mongodb,mysql&theme=dark"/>
+
+**Tools**<br/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman&theme=dark"/>
 
 </div>
 
-**Languages**
-
-<p>
-<img src="https://skillicons.dev/icons?i=java,python,c,cpp,js&theme=dark" />
-</p>
-
-**Frontend**
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,vite&theme=dark" />
-</p>
-
-**Backend & Databases**
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,supabase,mongodb,mysql&theme=dark" />
-</p>
-
-**Tools**
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman&theme=dark" />
-</p>
-
----
-
-<div align="center">
+<div align="center"><img src="./assets/divider.svg" width="100%" alt=""/></div>
 
 ### `03 — SELECTED WORKS`
 
-*Ideas transformed into working solutions.*
-
-</div>
-
 | PROJECT | WHAT IT DOES |
-|:---|:---|
+| :-- | :-- |
 | **PARAKH** | Identity screening using OCR and computer vision |
 | **VARNAR 360** | Emergency assistance for travellers |
 | **FARM MART** | Digital farmer-to-customer marketplace |
@@ -112,113 +65,57 @@ public class Nivedha {
 | **AI PATIENT MONITORING** | Real-time patient monitoring and risk prediction |
 | **PHISHING URL DETECTOR** | Machine-learning-based suspicious URL classification |
 
----
-
-<div align="center">
+<div align="center"><img src="./assets/divider.svg" width="100%" alt=""/></div>
 
 ### `04 — GITHUB STATISTICS`
 
-*Consistency is built one commit at a time.*
+<div align="center">
+
+<img height="180" alt="Stats" src="https://github-readme-stats.vercel.app/api?username=Nivedha0621&show_icons=true&hide_border=false&bg_color=0a0a0a&title_color=e01b24&text_color=c0c0c0&icon_color=c0c0c0&border_color=3a3a3a&ring_color=e01b24&rank_icon=github"/>
+<img height="180" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nivedha0621&layout=compact&hide_border=false&bg_color=0a0a0a&title_color=e01b24&text_color=c0c0c0&border_color=3a3a3a"/>
 
 <br/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Nivedha0621&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=C83A45&icon_color=C83A45&text_color=C9C9C9&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nivedha0621&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=C83A45&text_color=C9C9C9" />
-
-<br/><br/>
-
-<img width="65%" src="https://streak-stats.demolab.com?user=Nivedha0621&hide_border=true&background=0D0D0D&ring=C83A45&fire=C83A45&currStreakLabel=C83A45&sideLabels=AAAAAA&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=777777" />
+<img alt="Streak" src="https://streak-stats.demolab.com?user=Nivedha0621&background=0A0A0A&border=3A3A3A&stroke=3A3A3A&ring=E01B24&fire=E01B24&currStreakNum=C0C0C0&sideNums=C0C0C0&currStreakLabel=E01B24&sideLabels=8C8C8C&dates=8C8C8C"/>
 
 </div>
 
----
-
-<div align="center">
+<div align="center"><img src="./assets/divider.svg" width="100%" alt=""/></div>
 
 ### `05 — CONTRIBUTION ACTIVITY`
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Nivedha0621&bg_color=0D0D0D&color=C9C9C9&line=9B2635&point=E5E5E5&area=true&hide_border=true" />
+<div align="center">
 
-<br/>
+<img alt="Activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=Nivedha0621&bg_color=0A0A0A&color=C0C0C0&line=C1121F&point=FFFFFF&area=true&hide_border=false&area_color=8B0000"/>
 
-<img width="100%" src="https://raw.githubusercontent.com/Nivedha0621/Nivedha0621/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake animation"/>
+<img alt="Contribution snake" src="https://raw.githubusercontent.com/Nivedha0621/Nivedha0621/output/github-contribution-grid-snake-dark.svg"/>
 
 </div>
 
----
-
-<div align="center">
+<div align="center"><img src="./assets/divider.svg" width="100%" alt=""/></div>
 
 ### `06 — BEYOND CODE`
 
-</div>
+| | |
+| :-- | :-- |
+| **GEMINI STUDENT AMBASSADOR**<br/>Technology community and innovation | **SMART INDIA HACKATHON**<br/>Team House of Codefire · Top 25 at college level |
+| **IIC STARTUP COMPETITION**<br/>Second Prize · Farm Mart | **VEMOTAM'26**<br/>Second Prize · Build in 60 Minutes |
 
-<table>
-<tr>
-<td width="50%" align="center">
-
-**GEMINI STUDENT AMBASSADOR**
-
-Technology community and innovation.
-
-</td>
-<td width="50%" align="center">
-
-**SMART INDIA HACKATHON**
-
-Team House of Codefire · Top 25 at college level.
-
-</td>
-</tr>
-<tr>
-<td width="50%" align="center">
-
-**IIC STARTUP COMPETITION**
-
-Second Prize · Farm Mart.
-
-</td>
-<td width="50%" align="center">
-
-**VEMOTAM'26**
-
-Second Prize · Build in 60 Minutes.
-
-</td>
-</tr>
-</table>
-
----
-
-<div align="center">
+<div align="center"><img src="./assets/divider.svg" width="100%" alt=""/></div>
 
 ### `07 — LET'S CONNECT`
 
-*Good ideas grow through good connections.*
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GITHUB-0A0A0A?style=for-the-badge&logo=github&logoColor=C0C0C0&labelColor=0A0A0A&color=3A3A3A)](https://github.com/Nivedha0621)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A0A0A?style=for-the-badge&logo=linkedin&logoColor=E01B24&labelColor=0A0A0A&color=3A3A3A)](https://www.linkedin.com/in/nivedha-r-b8b894352)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=E01B24&labelColor=0A0A0A&color=3A3A3A)](https://nivedha0621.github.io/Nivedha-Portfolio/)
 
 <br/>
 
-<a href="https://github.com/Nivedha0621">
-<img src="https://img.shields.io/badge/GITHUB-181818?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
-</a>
-
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/">
-<img src="https://img.shields.io/badge/LINKEDIN-181818?style=for-the-badge&logo=linkedin&logoColor=C83A45"/>
-</a>
-
-<a href="https://nivedha0621.github.io/Nivedha-Portfolio/">
-<img src="https://img.shields.io/badge/PORTFOLIO-181818?style=for-the-badge&logo=googlechrome&logoColor=C83A45"/>
-</a>
-
-<br/><br/>
-
-**BUILD WITH PURPOSE.**
-
+**BUILD WITH PURPOSE.**<br/>
 <sub>Learn continuously. Create fearlessly. Leave an impact.</sub>
 
-<br/><br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:080808,50:780D18,100:080808&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:080808,50:780D18,100:080808&section=footer" width="100%" alt=""/>
 
 </div>
