@@ -51,12 +51,12 @@ public class Nivedha {
 }
 ```
 
-- 🎓 Computer Science & Engineering undergraduate.
-- 💻 1,000+ programming problems solved.
-- ☕ Java as my primary programming language.
-- 🚀 Gemini Student Ambassador.
-- 🏆 Hackathon participant, project developer and student coordinator.
-- 🌱 Exploring full-stack engineering and AI-powered applications.
+-  Computer Science & Engineering undergraduate.
+-  1,000+ programming problems solved.
+-  Java as my primary programming language.
+-  Gemini Student Ambassador.
+-  Hackathon participant, project developer and student coordinator.
+-  Exploring full-stack engineering and AI-powered applications.
 
 ---
 
